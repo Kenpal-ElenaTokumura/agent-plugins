@@ -35,11 +35,13 @@ inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack).
 | `comment-cleaner` | `flash` | `Gemini Helium (copilot)` | `haiku` |
 | `explorer` | `flash` | `Gemini Helium (copilot)` | `haiku` |
 | `implementer` | `flash` | `['Gemini Helium (copilot)', 'Gemini 4 Neon (copilot)']` | `haiku` |
-| `reviewer` | `pro` | `['Gemini Helium (copilot)', 'Gemini 4 Carbon (copilot)']` | `sonnet` |
+| `reviewer` | `pro` | `['Gemini 4 Carbon (copilot)', 'Gemini Helium (copilot)']` | `sonnet` |
 | `verifier` | `flash` | `Gemini Helium (copilot)` | `haiku` |
 
 各メンバーの契約プランや好みに応じた調整が可能
 
 - **Antigravity**: `flash` / `flash_lite` / `pro` / `inherit`（ティア指定）
   - プランに応じて利用可能なモデルへ自動割り当てされる
+- **GitHub Copilot**: モデル名またはフォールバック順の配列で指定
+  - 配列指定時は先頭から優先して選択され、利用不可の場合に後続へフォールバックされる
 - **Claude Code**: `haiku` / `sonnet` / `opus` / `inherit`

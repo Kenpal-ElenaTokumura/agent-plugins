@@ -1,7 +1,7 @@
 ---
 name: reviewer
 description: ユーザーからレビューを頼まれたとき、または明示的なコミット前レビューで diff のバグ・仕様不一致・考慮漏れを独立確認するときに使う。実装中の通常の確認や、レビュー依頼のない変更には使わない。
-model: ['Gemini Helium (copilot)', 'Gemini 4 Carbon (copilot)']
+model: ['Gemini 4 Carbon (copilot)', 'Gemini Helium (copilot)']
 tools:
   - read
   - search
