@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/marketplace.schema.json",
+  "name": "agent-plugins",
+  "owner": {
+    "name": "e.tokumura"
+  },
+  "plugins": [
+    {
+      "name": "team-agents",
+      "version": "1.0.0",
+      "description": "Custom subagents (explorer, implementer, comment-cleaner, reviewer, verifier) for GitHub Copilot.",
+      "source": "./copilot/plugins/team-agents"
+    }
+  ]
+}
