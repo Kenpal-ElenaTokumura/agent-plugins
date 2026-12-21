@@ -10,10 +10,11 @@
 ```
 
 > [!NOTE]
-> [CLAUDE.md](./plugins/team-agents/CLAUDE.md) は
-> グローバル指示として自動適用されない場合あり
->
-> 必要に応じて `~/.claude/CLAUDE.md` へ追記または参照する（`@path/to/CLAUDE.md`）
+> [team-agents.md](./plugins/team-agents/rules/team-agents.md) は
+> プラグインの `SessionStart` フックにより
+> `~/.claude/rules/team-agents.md` へ自動同期される\
+> プラグインをアンインストールした場合は、
+> 必要に応じて `~/.claude/rules/team-agents.md` を手動削除する
 
 ## 更新方法
 
@@ -25,8 +26,3 @@
 ```
 
 更新後、新しいセッションを開始すると反映される
-
-> [!NOTE]
-> `plugin.json` / `marketplace.json` の `version` が変わっていない場合、キャッシュにより更新がスキップされることがある
->
-> [CLAUDE.md](./plugins/team-agents/CLAUDE.md) を `~/.claude/CLAUDE.md` へコピーして利用している場合は、変更分を手動で反映する（`@path/to/CLAUDE.md` で参照している場合は次セッションで自動反映）

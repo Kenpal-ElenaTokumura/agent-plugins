@@ -1,4 +1,4 @@
-# Claude Code Instructions
+# Team Agents Instructions
 
 ## サブエージェントへの分担
 
