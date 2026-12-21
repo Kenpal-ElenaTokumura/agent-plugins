@@ -1,7 +1,7 @@
 ---
 name: verifier
 description: reviewer が出した個別の指摘が実在するか、修正前に独立検証するときだけ使う。指摘 1 件につき 1 エージェントを使い、初回レビューや一般的な調査には使わない。
-model: 'Gemini Helium (copilot)'
+model: Gemini Helium (copilot)
 tools:
   - read
   - search
