@@ -1,6 +1,7 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "team-agents",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Custom subagents (explorer, implementer, comment-cleaner, reviewer, verifier) for GitHub Copilot.",
   "extensions": {
     "com.github.copilot": {
