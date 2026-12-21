@@ -1,5 +1,4 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/marketplace.schema.json",
   "name": "agent-plugins",
   "owner": {
     "name": "e.tokumura"
