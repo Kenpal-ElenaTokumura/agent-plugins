@@ -11,9 +11,9 @@ copilot plugin install team-agents@agent-plugins
 
 > [!NOTE]
 > [AGENTS.md](./plugins/team-agents/com.github.copilot/rules/AGENTS.md) は
-> 運用ルールの参照用
+> Agent Plugins 1.0 の `com.github.copilot/rules/` として Copilot CLI で自動読み込みされる
 >
-> グローバル適用時は Copilot のカスタム指示（例：`copilot-instructions.md` 等）へ取り込む
+> 自動読み込みに未対応のクライアントで利用する場合は、カスタム指示（例：`~/.copilot/copilot-instructions.md` や `~/.copilot/instructions/*.instructions.md`）へ取り込む
 
 ## 更新方法
 
@@ -24,5 +24,4 @@ copilot plugin update team-agents@agent-plugins
 更新後、新しいセッションを開始すると反映される
 
 > [!NOTE]
-> [AGENTS.md](./plugins/team-agents/com.github.copilot/rules/AGENTS.md) を
-> カスタム指示へコピーして利用している場合は、変更分を手動で反映する
+> カスタム指示へ手動でコピーして利用している場合は、変更分を手動で反映する
