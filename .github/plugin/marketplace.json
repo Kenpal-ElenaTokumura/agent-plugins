@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "team-agents",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Custom subagents (explorer, implementer, comment-cleaner, reviewer, verifier) for GitHub Copilot.",
       "source": "./copilot/plugins/team-agents"
     }

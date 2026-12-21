@@ -1,6 +1,6 @@
 {
   "name": "team-agents",
   "displayName": "Team Agents",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "チーム共通のカスタムサブエージェント（explorer, implementer, comment-cleaner, reviewer, verifier）とサブエージェント分担ルール。"
 }
