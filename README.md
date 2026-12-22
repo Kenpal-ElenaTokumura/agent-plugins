@@ -32,11 +32,11 @@ inspired by [pstack](https://github.com/cursor/plugins/tree/main/pstack).
 
 | エージェント | Antigravity | GitHub Copilot | Claude Code |
 | :--- | :--- | :--- | :--- |
-| `comment-cleaner` | `flash` | `Gemini Helium (copilot)` | `haiku` |
-| `explorer` | `flash` | `Gemini Helium (copilot)` | `haiku` |
-| `implementer` | `flash` | `['Gemini Helium (copilot)', 'Gemini 4 Neon (copilot)']` | `haiku` |
-| `reviewer` | `pro` | `['Gemini 4 Carbon (copilot)', 'Gemini Helium (copilot)']` | `sonnet` |
-| `verifier` | `flash` | `Gemini Helium (copilot)` | `haiku` |
+| `comment-cleaner` | `flash_lite` | `Gemini Helium (copilot)` | `haiku` |
+| `explorer` | `flash_lite` | `Gemini Helium (copilot)` | `haiku` |
+| `implementer` | `flash` | `['Gemini 4 Neon (copilot)', 'Gemini Helium (copilot)']` | `sonnet` |
+| `reviewer` | `pro` | `['Gemini 4 Carbon (copilot)', 'Gemini 4 Neon (copilot)', 'Gemini Helium (copilot)']` | `opus` |
+| `verifier` | `flash` | `['Gemini 4 Neon (copilot)', 'Gemini Helium (copilot)']` | `sonnet` |
 
 各メンバーの契約プランや好みに応じた調整が可能
 

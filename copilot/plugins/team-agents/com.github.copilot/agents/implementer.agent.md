@@ -1,7 +1,7 @@
 ---
 name: implementer
 description: 設計・変更方針・対象範囲が決まった実装や機械的な修正に使う。仕様の解釈、設計判断、要件の決定が残っている作業には使わない。
-model: ['Gemini Helium (copilot)', 'Gemini 4 Neon (copilot)']
+model: ['Gemini 4 Neon (copilot)', 'Gemini Helium (copilot)']
 disable-model-invocation: false
 ---
 

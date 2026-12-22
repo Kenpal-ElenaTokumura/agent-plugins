@@ -2,7 +2,7 @@
 name: reviewer
 description: ユーザーからレビューを頼まれたとき、または明示的なコミット前レビューで diff のバグ・仕様不一致・考慮漏れを独立確認するときに使う。実装中の通常の確認や、レビュー依頼のない変更には使わない。
 tools: Read, Grep, Glob, Bash
-model: sonnet
+model: opus
 ---
 
 # Reviewer Agent

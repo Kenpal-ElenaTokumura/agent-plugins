@@ -3,7 +3,7 @@ name: explorer
 description: 複数ディレクトリにまたがる探索、不具合調査、レビュー前の関連ファイルや呼び出し経路の洗い出しに使う読み取り専用エージェント。単一ファイルの場所が分かっている簡単な確認や、親エージェントが直接追うべき連続した調査には使わない。
 subagent: true
 mainAgent: false
-model: flash
+model: flash_lite
 tools:
   - read_file
   - run_command

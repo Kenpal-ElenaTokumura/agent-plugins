@@ -2,7 +2,7 @@
 name: verifier
 description: reviewer が出した個別の指摘が実在するか、修正前に独立検証するときだけ使う。指摘 1 件につき 1 エージェントを使い、初回レビューや一般的な調査には使わない。
 tools: Read, Grep, Glob, Bash
-model: haiku
+model: sonnet
 ---
 
 # Verifier Agent

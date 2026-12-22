@@ -3,7 +3,7 @@ name: comment-cleaner
 description: 実装後、レビュー前に変更コードのコメントを掃除するときに使う。追加・修正されたコードコメントを削除し、コメントで言い訳している回避策を「要修正」として報告する。通常の実装中やドキュメント本文には使わない。
 subagent: true
 mainAgent: false
-model: flash
+model: flash_lite
 tools:
   - read_file
   - edit_file
